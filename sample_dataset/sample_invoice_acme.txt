@@ -1,0 +1,12 @@
+ACME OFFICE SUPPLIES
+Invoice Number: AC-1001
+Invoice Date: 2025-01-15
+Due Date: 2025-02-14
+
+Description                 Amount
+Printer paper                80.00
+Ink cartridges               20.00
+Subtotal                    100.00
+Tax                          10.00
+Grand Total                 110.00
+Currency: USD

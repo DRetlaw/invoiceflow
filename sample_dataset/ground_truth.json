@@ -1,0 +1,16 @@
+[
+  {
+    "text_file": "sample_invoice_acme.txt",
+    "vendor": "ACME OFFICE SUPPLIES",
+    "invoice_number": "AC-1001",
+    "invoice_date": "2025-01-15",
+    "total": 110.0
+  },
+  {
+    "text_file": "sample_invoice_northwind.txt",
+    "vendor": "NORTHWIND DESIGN STUDIO",
+    "invoice_number": "NW-2025-044",
+    "invoice_date": "2025-03-02",
+    "total": 300.0
+  }
+]

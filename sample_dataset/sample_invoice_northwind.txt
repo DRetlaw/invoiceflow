@@ -1,0 +1,8 @@
+NORTHWIND DESIGN STUDIO
+Invoice No: NW-2025-044
+Date: 2025-03-02
+Payment Due: 2025-03-16
+Subtotal: 250.00
+VAT: 50.00
+Total: 300.00
+Currency: EUR
